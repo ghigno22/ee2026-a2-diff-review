@@ -1,0 +1,33 @@
+# Change Review Study: unified vs side-by-side diff
+
+Web application and reproduction package for Experiment 2 (Experimentation & Evaluation 2026, Alberto Ghignone).
+
+Research question: does the visualisation of changes (unified diff vs side-by-side diff) affect how accurately and how quickly people identify unintended modifications?
+
+## Files
+
+| File | What it is |
+|---|---|
+| `index.html`, `style.css`, `app.js` | The experiment (static web page, no build step) |
+| `scenarios.js` | The 2 practice and 16 measured scenarios, in a code and a text version |
+| `build_scenarios.py` | Generates `scenarios.js` and checks the design constraints |
+| `config.js` | URL of the data endpoint and minimum window width |
+| `apps_script.gs` | Google Apps Script that stores the results in a Google Sheet |
+
+## Design implemented by the app
+
+- Background questions; the answer to "Can you comfortably read simple code?" assigns the **code** or **text** track.
+- Two practice tasks with feedback (one per layout), then 16 measured tasks without feedback.
+- Each participant is randomly assigned **version A** (scenario set 1 unified, set 2 side-by-side) or **version B** (the opposite); the 16 tasks appear in random order.
+- For each task: answer (Yes/No), correctness, response time (from display to the Yes/No click, `performance.now()`), and, after a "No", the line the participant clicks as the unintended change.
+- Windows narrower than 1000 px cannot start the study. Adding `?test=1` to the URL marks a run as a test (pilot) run.
+
+## Run locally
+
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000/?test=1
+```
+
+## Data
+Data is stored in a Google Sheet with two tabs: `participants` (one row per participant) and `trials` (one row per task). Export each tab with File → Download → CSV.
