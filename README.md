@@ -17,8 +17,8 @@ Research question: does the visualisation of changes (unified diff vs side-by-si
 ## Design implemented by the app
 
 - Background questions; the answer to "Can you comfortably read simple code?" assigns the **code** or **text** track.
-- Two practice tasks with feedback (one per layout), then 16 measured tasks without feedback.
-- Each participant is randomly assigned **version A** (scenario set 1 unified, set 2 side-by-side) or **version B** (the opposite); the 16 tasks appear in random order.
+- Two parts (blocks), one per layout. Each part: a practice task with feedback, 8 measured tasks without feedback (random order), and 3 questions about that layout (ease, confidence, effort; 1-5).
+- Each participant is randomly allocated to one of four groups (Latin square): **version** A (scenario set 1 unified, set 2 side-by-side) or B (the opposite) crossed with **block order** unified-first or sbs-first.
 - For each task: answer (Yes/No), correctness, response time (from display to the Yes/No click, `performance.now()`), and, after a "No", the line the participant clicks as the unintended change.
 - Windows narrower than 1000 px cannot start the study. Adding `?test=1` to the URL marks a run as a test (pilot) run.
 
