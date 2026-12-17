@@ -1,0 +1,29 @@
+measure,track,layout,n,min,q1,median,q3,max,mean,sd
+accuracy (%),all,Unified,11,75.0,100.0,100.0,100.0,100.0,96.59,8.08
+accuracy (%),all,Side-by-side,11,100.0,100.0,100.0,100.0,100.0,100.0,0.0
+accuracy (%),code,Unified,9,87.5,100.0,100.0,100.0,100.0,98.61,4.17
+accuracy (%),code,Side-by-side,9,100.0,100.0,100.0,100.0,100.0,100.0,0.0
+accuracy (%),text,Unified,2,75.0,81.25,87.5,93.75,100.0,87.5,17.68
+accuracy (%),text,Side-by-side,2,100.0,100.0,100.0,100.0,100.0,100.0,0.0
+detection (%),all,Unified,11,50.0,100.0,100.0,100.0,100.0,93.18,16.17
+detection (%),all,Side-by-side,11,75.0,100.0,100.0,100.0,100.0,95.45,10.11
+detection (%),code,Unified,9,75.0,100.0,100.0,100.0,100.0,97.22,8.33
+detection (%),code,Side-by-side,9,100.0,100.0,100.0,100.0,100.0,100.0,0.0
+detection (%),text,Unified,2,50.0,62.5,75.0,87.5,100.0,75.0,35.36
+detection (%),text,Side-by-side,2,75.0,75.0,75.0,75.0,75.0,75.0,0.0
+time (s),all,Unified,11,2.11,7.56,9.76,11.37,17.8,9.6,3.98
+time (s),all,Side-by-side,11,4.84,7.43,8.15,10.84,19.29,9.39,3.99
+time (s),code,Unified,9,6.59,8.26,9.76,10.72,12.42,9.52,2.09
+time (s),code,Side-by-side,9,7.38,7.53,8.56,11.79,19.29,10.28,3.87
+time (s),text,Unified,2,2.11,6.04,9.96,13.88,17.8,9.96,11.09
+time (s),text,Side-by-side,2,4.84,5.11,5.39,5.67,5.94,5.39,0.78
+detection adjacent (%),all,Unified,11,50.0,100.0,100.0,100.0,100.0,95.45,15.08
+detection adjacent (%),all,Side-by-side,11,50.0,100.0,100.0,100.0,100.0,90.91,20.23
+detection distant (%),all,Unified,11,50.0,100.0,100.0,100.0,100.0,90.91,20.23
+detection distant (%),all,Side-by-side,11,100.0,100.0,100.0,100.0,100.0,100.0,0.0
+rating ease (1-5),all,Unified,11,2.0,4.0,5.0,5.0,5.0,4.18,1.17
+rating ease (1-5),all,Side-by-side,11,3.0,4.0,4.0,5.0,5.0,4.27,0.65
+rating confidence (1-5),all,Unified,11,1.0,3.5,4.0,5.0,5.0,3.82,1.33
+rating confidence (1-5),all,Side-by-side,11,2.0,3.0,4.0,5.0,5.0,3.91,1.22
+rating effort (1-5),all,Unified,11,1.0,2.0,2.0,3.5,4.0,2.55,1.04
+rating effort (1-5),all,Side-by-side,11,1.0,1.5,2.0,3.0,4.0,2.27,1.01

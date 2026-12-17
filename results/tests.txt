@@ -1,0 +1,53 @@
+Paired t-tests, two-tailed, alpha = 0.05; difference = side-by-side minus unified.
+
+== Track: all (n=11)
+H1 accuracy (% correct): n=11, mean unified=96.59, mean side-by-side=100.00, mean difference (sbs - unified)=3.41, t(10)=1.40, p=0.192, Cohen's d=0.42  -> not significant
+Detection (% located): n=11, mean unified=93.18, mean side-by-side=95.45, mean difference (sbs - unified)=2.27, t(10)=0.56, p=0.588, Cohen's d=0.17  -> not significant
+H2 time of correct decisions (s, median per participant): n=11, mean unified=9.60, mean side-by-side=9.39, mean difference (sbs - unified)=-0.21, t(10)=-0.13, p=0.898, Cohen's d=-0.04  -> not significant
+
+== Track: code (n=9)
+H1 accuracy (% correct): n=9, mean unified=98.61, mean side-by-side=100.00, mean difference (sbs - unified)=1.39, t(8)=1.00, p=0.347, Cohen's d=0.33  -> not significant
+Detection (% located): n=9, mean unified=97.22, mean side-by-side=100.00, mean difference (sbs - unified)=2.78, t(8)=1.00, p=0.347, Cohen's d=0.33  -> not significant
+H2 time of correct decisions (s, median per participant): n=9, mean unified=9.52, mean side-by-side=10.28, mean difference (sbs - unified)=0.76, t(8)=0.71, p=0.498, Cohen's d=0.24  -> not significant
+
+== Track: text (n=2)
+H1 accuracy (% correct): not enough participants (n=2)
+Detection (% located): not enough participants (n=2)
+H2 time of correct decisions (s, median per participant): not enough participants (n=2)
+
+H3 location gap (distant - adjacent detection, %) compared between layouts: n=11, mean unified=-4.55, mean side-by-side=9.09, mean difference (sbs - unified)=13.64, t(10)=1.94, p=0.082, Cohen's d=0.58  -> not significant
+
+Rating ease (1-5, ordinal: exploratory): n=11, mean unified=4.18, mean side-by-side=4.27, mean difference (sbs - unified)=0.09, t(10)=0.27, p=0.796, Cohen's d=0.08  -> not significant
+Rating confidence (1-5, ordinal: exploratory): n=11, mean unified=3.82, mean side-by-side=3.91, mean difference (sbs - unified)=0.09, t(10)=0.29, p=0.779, Cohen's d=0.09  -> not significant
+Rating effort (1-5, ordinal: exploratory): n=11, mean unified=2.55, mean side-by-side=2.27, mean difference (sbs - unified)=-0.27, t(10)=-1.00, p=0.341, Cohen's d=-0.30  -> not significant
+
+Preferred layout:
+preferred_layout
+Two-column view       7
+Single-column view    2
+No preference         2
+
+Easier layout:
+easier_layout
+Two-column view       5
+No preference         4
+Single-column view    2
+
+Accuracy per scenario (all participants):
+scenario_id  kind    
+S01          correct     1.00
+S02          correct     1.00
+S03          correct     1.00
+S04          correct     1.00
+S05          adjacent    1.00
+S06          adjacent    0.91
+S07          distant     1.00
+S08          distant     0.91
+S09          correct     1.00
+S10          correct     1.00
+S11          correct     1.00
+S12          correct     1.00
+S13          adjacent    1.00
+S14          adjacent    1.00
+S15          distant     1.00
+S16          distant     0.91

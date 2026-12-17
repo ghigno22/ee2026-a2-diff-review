@@ -1,0 +1,53 @@
+Paired t-tests, two-tailed, alpha = 0.05; difference = side-by-side minus unified.
+
+== Track: all (n=19)
+H1 accuracy (% correct): n=19, mean unified=73.68, mean side-by-side=78.29, mean difference (sbs - unified)=4.61, t(18)=1.33, p=0.202, Cohen's d=0.30  -> not significant
+Detection (% located): n=19, mean unified=56.58, mean side-by-side=57.89, mean difference (sbs - unified)=1.32, t(18)=0.57, p=0.578, Cohen's d=0.13  -> not significant
+H2 time of correct decisions (s, median per participant): n=19, mean unified=5.92, mean side-by-side=5.77, mean difference (sbs - unified)=-0.15, t(18)=-0.17, p=0.867, Cohen's d=-0.04  -> not significant
+
+== Track: code (n=15)
+H1 accuracy (% correct): n=15, mean unified=75.83, mean side-by-side=80.00, mean difference (sbs - unified)=4.17, t(14)=1.05, p=0.313, Cohen's d=0.27  -> not significant
+Detection (% located): n=15, mean unified=61.67, mean side-by-side=63.33, mean difference (sbs - unified)=1.67, t(14)=1.00, p=0.334, Cohen's d=0.26  -> not significant
+H2 time of correct decisions (s, median per participant): n=15, mean unified=6.09, mean side-by-side=6.43, mean difference (sbs - unified)=0.34, t(14)=0.52, p=0.614, Cohen's d=0.13  -> not significant
+
+== Track: text (n=4)
+H1 accuracy (% correct): n=4, mean unified=65.62, mean side-by-side=71.88, mean difference (sbs - unified)=6.25, t(3)=0.77, p=0.495, Cohen's d=0.39  -> not significant
+Detection (% located): n=4, mean unified=37.50, mean side-by-side=37.50, mean difference (sbs - unified)=0.00, t(3)=0.00, p=1.000, Cohen's d=0.00  -> not significant
+H2 time of correct decisions (s, median per participant): n=4, mean unified=5.30, mean side-by-side=3.30, mean difference (sbs - unified)=-1.99, t(3)=-0.53, p=0.631, Cohen's d=-0.27  -> not significant
+
+H3 location gap (distant - adjacent detection, %) compared between layouts: n=19, mean unified=-2.63, mean side-by-side=0.00, mean difference (sbs - unified)=2.63, t(18)=0.37, p=0.716, Cohen's d=0.08  -> not significant
+
+Rating ease (1-5, ordinal: exploratory): n=19, mean unified=3.68, mean side-by-side=3.68, mean difference (sbs - unified)=0.00, t(18)=0.00, p=1.000, Cohen's d=0.00  -> not significant
+Rating confidence (1-5, ordinal: exploratory): n=19, mean unified=3.47, mean side-by-side=3.58, mean difference (sbs - unified)=0.11, t(18)=0.44, p=0.667, Cohen's d=0.10  -> not significant
+Rating effort (1-5, ordinal: exploratory): n=19, mean unified=2.47, mean side-by-side=2.32, mean difference (sbs - unified)=-0.16, t(18)=-0.90, p=0.380, Cohen's d=-0.21  -> not significant
+
+Preferred layout:
+preferred_layout
+Two-column view       8
+No preference         6
+Single-column view    5
+
+Easier layout:
+easier_layout
+No preference         7
+Two-column view       7
+Single-column view    5
+
+Accuracy per scenario (all participants):
+scenario_id  kind    
+S01          correct     0.95
+S02          correct     0.89
+S03          correct     0.68
+S04          correct     0.79
+S05          adjacent    0.79
+S06          adjacent    0.63
+S07          distant     0.63
+S08          distant     0.63
+S09          correct     0.89
+S10          correct     0.89
+S11          correct     0.84
+S12          correct     0.84
+S13          adjacent    0.79
+S14          adjacent    0.74
+S15          distant     0.63
+S16          distant     0.53

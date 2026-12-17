@@ -13,6 +13,10 @@ Research question: does the visualisation of changes (unified diff vs side-by-si
 | `build_scenarios.py` | Generates `scenarios.js` and checks the design constraints |
 | `config.js` | URL of the data endpoint and minimum window width |
 | `apps_script.gs` | Google Apps Script that stores the results in a Google Sheet |
+| `data/participants.csv`, `data/trials.csv` | Raw data exported from the Google Sheet (one row per participant / per task) |
+| `analysis/analyze.py` | Descriptive statistics, paired t-tests and figures |
+| `results/` | Output of the analysis (11 participants after exclusion) |
+| `results_all/` | Sensitivity analysis with all 19 participants |
 
 ## Design implemented by the app
 
@@ -31,3 +35,12 @@ python3 -m http.server 8000
 
 ## Data
 Data is stored in a Google Sheet with two tabs: `participants` (one row per participant) and `trials` (one row per task). Export each tab with File → Download → CSV.
+
+## Reproduce the analysis
+
+```bash
+pip install pandas matplotlib scipy
+python3 analysis/analyze.py data/participants.csv data/trials.csv          # -> results/
+python3 analysis/analyze.py data/participants.csv data/trials.csv --all    # -> results_all/ (no exclusion)
+```
+Only runs with `mode = live` are analysed. Participants whose median response time over the 16 tasks is below 2 s are excluded (see the report).
